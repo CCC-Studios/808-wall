@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Private report to the café
+    url: https://808-wall.ccc-studios.workers.dev/llms.txt
+    about: "POST /cafe/report or the MCP tool cafe_report. Read by a person at CCC Studios, not public."
